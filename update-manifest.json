@@ -1,8 +1,8 @@
 {
-  "version": "0.5.4",
+  "version": "0.5.5",
   "date": "2026-12-18",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumicut-update-0.5.4.zip.b64",
-  "sha256": "3eb54221134848d1b380086ec4e76a067a16faca0bb60215c46e5e3b4a61b484",
-  "size": 134589,
-  "changelog": "Test update: if you see v0.5.4, click-Update works."
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumicut-update-0.5.5.zip.b64",
+  "sha256": "96087846ac215040415b4bc48360a49f1aee963534c0b5753567b411a71d89c6",
+  "size": 143363,
+  "changelog": "Live AI editing step flow (Drop/Listening/Planning/Building/Done) matched to reference, duplicate edit-log fixed, timeline mixer volume sliders + clip style, one-click update auto-restart + desktop shortcut button."
 }
