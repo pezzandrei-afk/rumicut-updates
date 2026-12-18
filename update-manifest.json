@@ -1,8 +1,8 @@
 {
-  "version": "0.5.5",
+  "version": "0.5.6",
   "date": "2026-12-18",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumicut-update-0.5.5.zip.b64",
-  "sha256": "96087846ac215040415b4bc48360a49f1aee963534c0b5753567b411a71d89c6",
-  "size": 143363,
-  "changelog": "Live AI editing step flow (Drop/Listening/Planning/Building/Done) matched to reference, duplicate edit-log fixed, timeline mixer volume sliders + clip style, one-click update auto-restart + desktop shortcut button."
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumicut-update-0.5.6.zip.b64",
+  "sha256": "d3ea168b361e4bf8ef234735d2eabf51bad05124dc801c0a337077550d098401",
+  "size": 148353,
+  "changelog": "Preview stays left in every live step (Building included), timeline fit-to-width with Fit/zoom and sane thumbnail tiles, Windows save-lock retry (no more WinError 5), volume capped at 100%, and sound truly editable: generated music bed in first cut, Add music/SFX actions in empty lanes, sound clip volume/fade/replace/delete in inspector."
 }
