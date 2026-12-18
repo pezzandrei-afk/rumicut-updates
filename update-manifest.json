@@ -1,8 +1,8 @@
 {
-  "version": "0.5.3",
+  "version": "0.5.4",
   "date": "2026-12-18",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumicut-update-0.5.3.zip.b64",
-  "sha256": "003d878efe72a1dd376494ba57081e91051965a1b30b354747399a2f5b72d6e0",
-  "size": 134547,
-  "changelog": "Click-Update hosting live: updates now publish here; Dropcut-style editor layout; long-filename upload fix."
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumicut-update-0.5.4.zip.b64",
+  "sha256": "3eb54221134848d1b380086ec4e76a067a16faca0bb60215c46e5e3b4a61b484",
+  "size": 134589,
+  "changelog": "Test update: if you see v0.5.4, click-Update works."
 }
