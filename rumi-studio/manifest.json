@@ -1,7 +1,7 @@
 {
-  "version": "0.2.4",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.2.4.zip.b64",
-  "sha256": "84bb6b814379a4b91e596388b6ca73eced98ea1de496bdb0b5cb60167ee4f1e1",
+  "version": "0.3.0",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.3.0.zip.b64",
+  "sha256": "791e3c8bb13187f241209dc5d1bfb558912e59cf7ff04c690c7056f82df2cb21",
   "encoding": "base64",
-  "notes": "Update banner fixed: it no longer stretches into a giant gold pill or covers the page."
+  "notes": "New exact UI: Styles, Projects, Characters, Editor with pipeline, timeline and AI panel. All your channels, skills, voice and posting tools kept."
 }
