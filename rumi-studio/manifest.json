@@ -1,7 +1,7 @@
 {
-  "version": "0.5.0",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.0.zip.b64",
-  "sha256": "679585ac998ff4ba796c6fb2b472a109f5be6bd20219085f173c354578b7488a",
+  "version": "0.5.1",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.1.zip.b64",
+  "sha256": "02cc60589eb00ad9d473e978b81d8a5e1537eb53f5c537719f97c315680f15c4",
   "encoding": "base64",
-  "notes": "New short flow from your video: Start/Story/Settings modal, choose style and main character, AI story / your script / your audio, Google Gemini free voice + ElevenLabs, Vertical 9:16 or Portrait 3:4. Editor: one-word captions, shot thumbnails, voice waveform. Your projects and keys stay."
+  "notes": "Styles based on your 3 channels with real covers: Stick V2 = Kwento ni Lolo, Stick V1 = Beanhead Stories, Cinematic Craft = Rei's Stick, Cinematic Blocks = Filipino town long-form, Horror POV = Night File pamahiin. Recipes drive defaults, AI prompt, storyboard, captions. Projects and keys stay."
 }
