@@ -1,7 +1,7 @@
 {
-  "version": "0.2.1",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.2.1.zip.b64",
-  "sha256": "f29c57a5ac99c5231b63e31caeb1bb0b9cd7c3ce41db54adbc2ac6cdc642020d",
+  "version": "0.2.2",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.2.2.zip.b64",
+  "sha256": "a6ad49684afffad1b3e717fba07ef6767bc89598d77bbaab153b540b8c49d7e8",
   "encoding": "base64",
-  "notes": "Skills screen: editable channel recipe books (Rei, Lolo, Beanhead, General) sent to whichever AI is connected; export skill zip for Claude, import, reset."
+  "notes": "Skills screen (editable channel recipe books sent to your AI, export for Claude) + auto-directed storyboard: expression/setting/action/camera/props set for you, dropdowns hidden behind Adjust shot."
 }
