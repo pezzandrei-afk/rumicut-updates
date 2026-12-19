@@ -1,7 +1,7 @@
 {
-  "version": "0.5.2",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.2.zip.b64",
-  "sha256": "54ba1a7ba00c2a7db7414557cae5976664814b53280dabc3bf293855f33fa1f9",
+  "version": "0.5.3",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.3.zip.b64",
+  "sha256": "8755ab67726330d5d37dd6ca2a57adcbeef401ee0ac9dd71d6417cf68e1e8bc5",
   "encoding": "base64",
-  "notes": "Editor playback fixed: one play button only (no double player), clicking a shot or the timeline now moves the preview, click the picture to play/pause, red playhead on the timeline, -5s/+5s buttons. Your projects and keys stay."
+  "notes": "One Voice card everywhere: Kokoro (free, offline) is now the default with the API key field disabled; pick Google Gemini or ElevenLabs and the key field enables. First Kokoro use downloads the ~154 MB voice pack once, then it works offline forever. Your projects and keys stay."
 }
