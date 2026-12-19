@@ -1,7 +1,7 @@
 {
-  "version": "0.5.7",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.7.zip.b64",
-  "sha256": "6c4f904127399776eb9e79047b8f4f855c6836448dbc4f5cc429ee5f24988ea4",
+  "version": "0.5.8",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.8.zip.b64",
+  "sha256": "e4a9737c4b1da389e966c1e5c79638c583e1031c5a590d8862da9c6be6414dd7",
   "encoding": "base64",
-  "notes": "Google retired the Gemini 2.5 models, so the Gemini list is now 3.1 Pro Preview (best), 3.8 Flash (balanced default, free tier), 3.5 Flash-Lite (fastest, free tier) and Flash Latest. If your saved model was Gemini 2.5 Flash-Lite/Flash/Pro it switches automatically to the current replacement \u2014 your key stays \u2014 with a notice in Settings; press Test connection to confirm. Retired-model errors now show a plain message with a one-click Switch to recommended model button instead of a raw service error. Your projects and keys stay."
+  "notes": "AI Apply fixed: exact edits like change shot 1 caption to \"Hello\" now apply instantly and update the storyboard, captions lane, preview and script; the toast names exactly what changed, and \"Nothing changed\" is shown honestly when a reply edits nothing (no more false success). AI edits now receive your current captions and must return explicit edits. Editing narration after voiceover marks the voiceover stale with a Redo voiceover button. Undo button in the activity feed and Ctrl+Z undo the last edit. Your projects and keys stay."
 }
