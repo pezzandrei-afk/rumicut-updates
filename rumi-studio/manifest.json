@@ -1,7 +1,7 @@
 {
   "version": "0.5.6",
   "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.6.zip.b64",
-  "sha256": "3248c69bd146caca559897a2fa7f7506ca3837f4809445b77fca3bb5cfe36e85",
+  "sha256": "1024c356786adec61cf4fb7f8f0df4aba888b1d70fd5e5d5944e147f22656021",
   "encoding": "base64",
   "notes": "Click the model chip in the Rumi AI panel to choose your AI model: Claude Opus/Sonnet/Haiku, OpenAI GPT-4o/mini, Gemini Pro/Flash/Flash-Lite, with plain notes (best quality, balanced, fastest/cheapest). Settings > AI was reviewed: provider + model dropdowns, custom model id, API key per provider (disabled in Paste mode), and a Test connection button. Chip and Settings always stay in sync. Fixed stuck 'Applying change': Apply now shows progress, cannot stack duplicates, and a failure or 95s timeout replaces the pending entry with a plain error and retry. Your projects and keys stay."
 }
