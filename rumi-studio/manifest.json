@@ -1,7 +1,7 @@
 {
-  "version": "0.2.2",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.2.2.zip.b64",
-  "sha256": "a6ad49684afffad1b3e717fba07ef6767bc89598d77bbaab153b540b8c49d7e8",
+  "version": "0.2.3",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.2.3.zip.b64",
+  "sha256": "8b37e9f2e9e68811e4b89312c0346e3454da45d42323acf30720135115be7923",
   "encoding": "base64",
-  "notes": "Skills screen (editable channel recipe books sent to your AI, export for Claude) + auto-directed storyboard: expression/setting/action/camera/props set for you, dropdowns hidden behind Adjust shot."
+  "notes": "Render crash fixed (font % bug). Voice stage: ElevenLabs first, other voices below. Preview with sound: hear voice+music+effects, sliders adjust live. Cover + caption auto-generated and editable."
 }
