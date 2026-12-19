@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.3.0.zip.b64",
-  "sha256": "791e3c8bb13187f241209dc5d1bfb558912e59cf7ff04c690c7056f82df2cb21",
+  "version": "0.4.0",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.4.0.zip.b64",
+  "sha256": "c76b04e4ed8466139adf49bc5638f34ea12123a92d25f902bea061ce17708460",
   "encoding": "base64",
-  "notes": "New exact UI: Styles, Projects, Characters, Editor with pipeline, timeline and AI panel. All your channels, skills, voice and posting tools kept."
+  "notes": "Only the pictured UI: Styles, Projects, Characters, Editor pipeline. Old Library, Skills, channel presets and posting removed. Your projects and keys stay."
 }
