@@ -1,7 +1,7 @@
 {
-  "version": "0.5.1",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.1.zip.b64",
-  "sha256": "02cc60589eb00ad9d473e978b81d8a5e1537eb53f5c537719f97c315680f15c4",
+  "version": "0.5.2",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.2.zip.b64",
+  "sha256": "54ba1a7ba00c2a7db7414557cae5976664814b53280dabc3bf293855f33fa1f9",
   "encoding": "base64",
-  "notes": "Styles based on your 3 channels with real covers: Stick V2 = Kwento ni Lolo, Stick V1 = Beanhead Stories, Cinematic Craft = Rei's Stick, Cinematic Blocks = Filipino town long-form, Horror POV = Night File pamahiin. Recipes drive defaults, AI prompt, storyboard, captions. Projects and keys stay."
+  "notes": "Editor playback fixed: one play button only (no double player), clicking a shot or the timeline now moves the preview, click the picture to play/pause, red playhead on the timeline, -5s/+5s buttons. Your projects and keys stay."
 }
