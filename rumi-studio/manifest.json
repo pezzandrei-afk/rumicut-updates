@@ -1,7 +1,7 @@
 {
-  "version": "0.5.3",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.3.zip.b64",
-  "sha256": "8755ab67726330d5d37dd6ca2a57adcbeef401ee0ac9dd71d6417cf68e1e8bc5",
+  "version": "0.5.4",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.4.zip.b64",
+  "sha256": "566ad004fea19800968670b25bb09dec166c45b54d7738e34434241281c8821f",
   "encoding": "base64",
-  "notes": "One Voice card everywhere: Kokoro (free, offline) is now the default with the API key field disabled; pick Google Gemini or ElevenLabs and the key field enables. First Kokoro use downloads the ~154 MB voice pack once, then it works offline forever. Your projects and keys stay."
+  "notes": "Voice card cleaned up: Test connection and English (Charlie) / Tagalog (Luigi) voice pickers are now inside the one Voice card. Style and Model dropdowns removed - direction and model are automatic from your style (Luigi eleven_v4, Charlie multilingual). Emotion (Liveliness) slider explained, Calm to Expressive. Speed control removed - narration stays at natural pace. Your projects, keys and narrator choices stay."
 }
