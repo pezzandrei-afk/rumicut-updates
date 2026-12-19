@@ -1,7 +1,7 @@
 {
-  "version": "0.5.8",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.8.zip.b64",
-  "sha256": "e4a9737c4b1da389e966c1e5c79638c583e1031c5a590d8862da9c6be6414dd7",
+  "version": "0.5.9",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.9.zip.b64",
+  "sha256": "c2177ee842be4dc9252b33d691d68fbc6a09d03707873df1a1cd3d0181fbddce",
   "encoding": "base64",
-  "notes": "AI Apply fixed: exact edits like change shot 1 caption to \"Hello\" now apply instantly and update the storyboard, captions lane, preview and script; the toast names exactly what changed, and \"Nothing changed\" is shown honestly when a reply edits nothing (no more false success). AI edits now receive your current captions and must return explicit edits. Editing narration after voiceover marks the voiceover stale with a Redo voiceover button. Undo button in the activity feed and Ctrl+Z undo the last edit. Your projects and keys stay."
+  "notes": "Rumi AI is now a real chat agent: tell it the change (e.g. change shot 1 caption to \"Hello\", make it funnier, undo that) and it edits AND finishes everything itself \u2014 regenerates the voice with your same provider, retimes captions/shots, rebuilds scenes and sound, and updates the preview on the changed shot. No storyboard drawer popup, no manual Redo. Kokoro/Gemini voice is free and automatic; ElevenLabs asks first with the credit estimate (Confirm/Cancel in chat). Questions are answered without editing, follow-ups remember the conversation, failures say exactly what failed with a Retry button. Your projects and keys stay."
 }
