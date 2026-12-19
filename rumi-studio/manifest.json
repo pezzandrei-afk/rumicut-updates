@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.2.0.zip.b64",
-  "sha256": "f4a8c4d2ac06ba69012178f37a962c16589de715a524b12c6cdc7d155533e061",
+  "version": "0.2.1",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.2.1.zip.b64",
+  "sha256": "f29c57a5ac99c5231b63e31caeb1bb0b9cd7c3ce41db54adbc2ac6cdc642020d",
   "encoding": "base64",
-  "notes": "AI writer + ElevenLabs voice + channel presets + Library with post/schedule to Rei, Lolo, Beanhead."
+  "notes": "Skills screen: editable channel recipe books (Rei, Lolo, Beanhead, General) sent to whichever AI is connected; export skill zip for Claude, import, reset."
 }
