@@ -1,7 +1,7 @@
 {
-  "version": "0.5.4",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.4.zip.b64",
-  "sha256": "566ad004fea19800968670b25bb09dec166c45b54d7738e34434241281c8821f",
+  "version": "0.5.5",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.5.zip.b64",
+  "sha256": "6a27b384715b0e23327ffeec538b7914f1ab3cfe9d39ecafa8b1e5584942b911",
   "encoding": "base64",
-  "notes": "Voice card cleaned up: Test connection and English (Charlie) / Tagalog (Luigi) voice pickers are now inside the one Voice card. Style and Model dropdowns removed - direction and model are automatic from your style (Luigi eleven_v4, Charlie multilingual). Emotion (Liveliness) slider explained, Calm to Expressive. Speed control removed - narration stays at natural pace. Your projects, keys and narrator choices stay."
+  "notes": "Paste mode is now guided, not silent: banner explains no AI brain is connected and the starter template is not AI-written yet, with 4 steps - Copy AI prompt, paste to Rumi in chat, paste reply back, Apply. Your story idea is now labeled the topic with per-style examples, and a Tagalog pamahiin topic in an English style warns with a one-click switch to Stick V2 + Tagalog + Luigi. Different topics now make different storyboards (bag, asin, jeepney, fan props/settings). Beanhead lead character fixed, Kokoro defaults to Michael male narrator, word counts unified. Your projects and keys stay."
 }
