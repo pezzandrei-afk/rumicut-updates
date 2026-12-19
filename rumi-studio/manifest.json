@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.1.0.zip.b64",
-  "sha256": "a994b06947c221d8a68086ca008dad19c5b49b446d5c9a10ba40d327bdeb08c7",
+  "version": "0.2.0",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.2.0.zip.b64",
+  "sha256": "f4a8c4d2ac06ba69012178f37a962c16589de715a524b12c6cdc7d155533e061",
   "encoding": "base64",
-  "notes": "First release \u2014 one idea in, finished Short out."
+  "notes": "AI writer + ElevenLabs voice + channel presets + Library with post/schedule to Rei, Lolo, Beanhead."
 }
