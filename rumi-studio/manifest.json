@@ -1,7 +1,7 @@
 {
-  "version": "0.7.6",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.6.zip.b64",
-  "sha256": "96d83bdee6b5cc25fb93be0cf5720c7251010b9440e0cfe48b6728b1746794ed",
+  "version": "0.7.7",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.7.zip.b64",
+  "sha256": "5239f86ca7f2fb75361bb7ce0f8f98a1855790ef165f724e03529fee7f2281fc",
   "encoding": "base64",
-  "notes": "Stem architecture: separate Voice/Video/Music/SFX/Captions assets, timeline edits apply live (voice 0% really silent), Assets folders with replace/download, voice move/replace/remove."
+  "notes": "v0.7.7 Build workflow: Trim silences & speed modal (real silence cuts, speed/pitch, shots move with words, undo), Build video modal (Plan first with approval or All in one go, must-include, quality, time limit, Stop), Captions font & look (8 presets, custom colours/outline/shadow/glow, upload your .ttf/.otf — burned into export), director log with live steps + building timer, flagged-shot QA with Fix flagged, visible sound plan (library, chosen hits, dB levels), New Short Story kind/what-you-want/Write it again editable script, Settings voice style direction. Keys and projects preserved."
 }
