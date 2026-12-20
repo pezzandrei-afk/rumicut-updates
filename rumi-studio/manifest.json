@@ -1,7 +1,7 @@
 {
-  "version": "0.5.9",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.9.zip.b64",
-  "sha256": "c2177ee842be4dc9252b33d691d68fbc6a09d03707873df1a1cd3d0181fbddce",
+  "version": "0.5.10",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.10.zip.b64",
+  "sha256": "51f3b0a377f6a640248a17e1ca52a485549060fc11c9a84dea1218e4643ccbea",
   "encoding": "base64",
-  "notes": "Rumi AI is now a real chat agent: tell it the change (e.g. change shot 1 caption to \"Hello\", make it funnier, undo that) and it edits AND finishes everything itself \u2014 regenerates the voice with your same provider, retimes captions/shots, rebuilds scenes and sound, and updates the preview on the changed shot. No storyboard drawer popup, no manual Redo. Kokoro/Gemini voice is free and automatic; ElevenLabs asks first with the credit estimate (Confirm/Cancel in chat). Questions are answered without editing, follow-ups remember the conversation, failures say exactly what failed with a Retry button. Your projects and keys stay."
+  "notes": "New Rumi Studio logo (gold R phone frame): sidebar, New short header, Settings/Usage version area and favicon now show it. On Windows the app also points your Desktop, Start Menu and pinned taskbar shortcuts at the new logo automatically \u2014 projects, keys and settings untouched. Note: the icon embedded inside the old EXE file itself can only change with the new installer; the shortcut/taskbar logo changes with this update."
 }
