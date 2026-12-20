@@ -1,7 +1,7 @@
 {
-  "version": "0.6.7",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.7.zip.b64",
-  "sha256": "66c4fb2b62cd79c0dc444269dbd7cd9b2567bd3833ba900c31445807a389729b",
+  "version": "0.6.8",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.8.zip.b64",
+  "sha256": "efbdc075555849a6cb714f11addfa0bb28cb3cf1512cd6c2b8f90da0063d26a1",
   "encoding": "base64",
-  "notes": "Draggable Editor columns: drag the divider beside the left Pipeline column to resize it, same for the right AI panel. Widths are remembered on your PC, double-click a divider to reset that side, preview and timeline adjust as you drag."
+  "notes": "Honest AI brain: only models from your own account are shown (Connect + Test connection loads them), Claude-style Model · Effort picker in Settings and Editor, no fake Done — starter template says Needs AI brain until a real AI writes it, paste prompt carries the full style recipe and replies keep every shot field."
 }
