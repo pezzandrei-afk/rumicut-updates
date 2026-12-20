@@ -1,7 +1,7 @@
 {
-  "version": "0.6.10",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.10.zip.b64",
-  "sha256": "302999448ebc3dcbc78fc98c23e9cf916cd5262be5c531397a03ab5780492da6",
+  "version": "0.7.0",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.0.zip.b64",
+  "sha256": "e3526d6b99929ac281e5012c0cdc90e87dfe378dff0f0eb918d1566cb3607b55",
   "encoding": "base64",
-  "notes": "Compact Editor UI: one-line dismissible Paste mode banner, one-line Next, short sidebar AI status, helper text moved to tooltips, one-line Rumi AI intro. Less information on screen, essential labels/status/buttons kept."
+  "notes": "Beanhead per-shot scene system: distinct sari-sari, bahay kusina, street night, jeepney, palengke, school, office bill counter and rain sets; storyboard props (electric bill envelopes, bulb, phone, coin, umbrella, fan), staging poses, camera framings and lighting moods build the actual scene per shot."
 }
