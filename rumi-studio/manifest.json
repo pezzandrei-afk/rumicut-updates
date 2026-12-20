@@ -1,7 +1,7 @@
 {
-  "version": "0.6.5",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.5.zip.b64",
-  "sha256": "920048b50c419f507c50de55c761fd21c012fbca413ae650acbb3d763095c687",
+  "version": "0.6.6",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.6.zip.b64",
+  "sha256": "0dba9f8efe015e463abd527599d59f4ab6671626ff19e0adad18e29ab750711c",
   "encoding": "base64",
-  "notes": "API keys never reset: keys saved per provider (Claude/OpenAI/Gemini, voice keys separate), switching provider or model keeps every key, Saved checkmark placeholder, explicit Remove saved key only. Model list now loads the models available on your account after Test connection (built-in list labeled until connected), selected model kept even if not in account list. Claude-style model picker with plain descriptions and checkmark, plus Effort Low/Medium Recommended/High/Extra/Max in Settings and the Editor AI chip \u2014 higher effort is more thorough, slower, uses limits faster; Max warns about 5x usage. Effort saved per provider+model, default Medium."
+  "notes": "Compact model + Effort picker: model rows are one line (name + checkmark, description on hover), Effort is one small segmented row Low/Med/High/Extra/Max, explanation moved to hover tooltips, Max warning is one short line only when Max is selected, built-in/account note is one tiny line. Same compact picker in Settings and the Editor AI chip. Keys, account model lists, and effort behavior unchanged."
 }
