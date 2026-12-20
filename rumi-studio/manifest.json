@@ -1,7 +1,7 @@
 {
-  "version": "0.7.2",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.2.zip.b64",
-  "sha256": "7dba7297c9bff512d24d439cf5ab50ca6e479ef99f5ed9c91f928bc218a175c3",
+  "version": "0.7.3",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.3.zip.b64",
+  "sha256": "e48b5429182516262fb4cdb0d94adeb8a0d12c03dbc41cce80213cf72465d52e",
   "encoding": "base64",
-  "notes": "Flow-to-flow audit: prompt-first Home, honest labels, compact Settings, shortcuts, no drawer hijack"
+  "notes": "Timeline accuracy + pause freeze + editable SFX/transitions: exact voice-total timing, caption/SRT/preview sync, inspector popover restored, SFX add/remove/move/volume, transitions lane (cut/whip/fade/dissolve/zoom), pause freezes frame/clock/voice/music/SFX."
 }
