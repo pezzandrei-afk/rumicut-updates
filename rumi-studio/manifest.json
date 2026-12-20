@@ -1,7 +1,7 @@
 {
-  "version": "0.6.9",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.9.zip.b64",
-  "sha256": "d8299c70cdadc3622a513aecfb4523d2d87c321c2d151436a055dc6e8fb3c28e",
+  "version": "0.6.10",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.10.zip.b64",
+  "sha256": "302999448ebc3dcbc78fc98c23e9cf916cd5262be5c531397a03ab5780492da6",
   "encoding": "base64",
-  "notes": "Rumi Bridge: pick Rumi (bridge) in Settings, add your private rumi-bridge repo + fine-grained token (that repo only), Test connection, tell Rumi the repo name in chat. Generate/Regenerate/AI edits go to personal Rumi through the private mailbox — Waiting for Rumi with elapsed + Cancel, reply takes minutes, applied automatically."
+  "notes": "Compact Editor UI: one-line dismissible Paste mode banner, one-line Next, short sidebar AI status, helper text moved to tooltips, one-line Rumi AI intro. Less information on screen, essential labels/status/buttons kept."
 }
