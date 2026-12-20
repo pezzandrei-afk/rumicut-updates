@@ -1,7 +1,7 @@
 {
-  "version": "0.6.2",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.2.zip.b64",
-  "sha256": "79699b8d8e176b42007d00881567fcd84c06677273344efa58d4bc4fe887b389",
+  "version": "0.6.3",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.3.zip.b64",
+  "sha256": "c312ab2294d24138eacac477d13ac57e66822f8c50abb0f7faab1b729c4e53f6",
   "encoding": "base64",
-  "notes": "Beanhead preview fix: Stick animation V1 now ALWAYS uses the night sari-sari three.js renderer in preview and export \u2014 portrait 3:4, starter template, scenes waiting approval, or old export present. No more old flat cream character. Export failure retries 3D instead of flipping to classic."
+  "notes": "Delete projects: hover any project card for the trash button, or right-click a card and choose Delete project. A confirm dialog names the project first, only that project is deleted, and an Undo button stays for 10 seconds in case it was a mistake. Trial projects no longer pile up."
 }
