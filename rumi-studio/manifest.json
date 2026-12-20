@@ -1,7 +1,7 @@
 {
-  "version": "0.5.12",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.12.zip.b64",
-  "sha256": "0c00b635292d0ca4fcd34d86bc138d92cbc030cfd6ddf6202d5c38e7dcca9171",
+  "version": "0.5.13",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.13.zip.b64",
+  "sha256": "66c1d460be1f9dd1603604a0cd92584c9c137e57d7b91636da7b57efbe732276",
   "encoding": "base64",
-  "notes": "One Lead per channel only: Kwento ni Lolo = Lolo Pilo, Rei's Stick = The Guy, Beanhead Stories = Red Cap (red cap, blue hoodie). The v0.5.11 character pack cards are removed; side characters are now invented by the AI per story (name/look/voice spec, consistent within the video), and recurring roles (Lola, Apo, Mang Rudy, Aling Tindera, the ghost, Ren, Glasses, Granny...) keep locked recipe looks automatically. Old projects with removed character ids migrate to the channel Lead."
+  "notes": "Choose character now lists all Leads (Lolo Pilo, The Guy, Red Cap, Marco) and picking one switches style; lead portraits fixed (Red Cap red cap/blue hoodie everywhere, Marco portrait added). Card spacing audit across New Short and main screens. Timeline is editable: drag shot edges to trim, drag shots to reorder, split/duplicate/delete, click captions to edit/retime, voice/music trim and volume, effects markers toggle, zoom and undo."
 }
