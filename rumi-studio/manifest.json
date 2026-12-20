@@ -1,7 +1,7 @@
 {
-  "version": "0.6.3",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.3.zip.b64",
-  "sha256": "c312ab2294d24138eacac477d13ac57e66822f8c50abb0f7faab1b729c4e53f6",
+  "version": "0.6.4",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.4.zip.b64",
+  "sha256": "732e52967a76d1621b0766d4f237164e50e8e8d7891066bd652fcbac24a62a04",
   "encoding": "base64",
-  "notes": "Delete projects: hover any project card for the trash button, or right-click a card and choose Delete project. A confirm dialog names the project first, only that project is deleted, and an Undo button stays for 10 seconds in case it was a mistake. Trial projects no longer pile up."
+  "notes": "AI controls the storyboard: if Claude, OpenAI or Gemini is connected, New Short auto-generates the script + storyboard with that AI on create (setting, camera, action, expression per shot) \u2014 no more starter template. Paste mode starter is now topic-aware (kiss/girlfriend, peso/store, school, rain and more each get different scenes) and clearly labeled starter only until you paste the AI reply. New Regenerate storyboard button in Script and Storyboard: connected AI rewrites it, Paste mode copies the AI prompt for the 5 steps. AI direction is preserved exactly instead of being flattened to the same shots."
 }
