@@ -1,7 +1,7 @@
 {
-  "version": "0.5.13",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.13.zip.b64",
-  "sha256": "66c1d460be1f9dd1603604a0cd92584c9c137e57d7b91636da7b57efbe732276",
+  "version": "0.5.14",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.14.zip.b64",
+  "sha256": "289d28f12f0615ae5a4d772a09a1daa22a59f6d49c216a58af9ac13aa4500277",
   "encoding": "base64",
-  "notes": "Choose character now lists all Leads (Lolo Pilo, The Guy, Red Cap, Marco) and picking one switches style; lead portraits fixed (Red Cap red cap/blue hoodie everywhere, Marco portrait added). Card spacing audit across New Short and main screens. Timeline is editable: drag shot edges to trim, drag shots to reorder, split/duplicate/delete, click captions to edit/retime, voice/music trim and volume, effects markers toggle, zoom and undo."
+  "notes": "Choose Character now lists ALL characters of the picked style (Beanhead: Red Cap, Ren, Glasses, Cap & Mustache, Granny; Kwento: Lolo Pilo, Lola, Apo Lalaki, Apo Babae, Mang Rudy; Rei: The Guy, The Ghost, The Stick Figure; Blocks: Marco, Aling Tindera, Jeepney Driver). Each character has a turnaround sheet (front/3-4/side/back + poses): click a card to preview it, Use as main character to lead the video. Characters page shows full cast per style with Turnaround view. Any cast member can be main character; generation follows their locked look."
 }
