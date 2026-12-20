@@ -1,7 +1,7 @@
 {
-  "version": "0.7.7",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.7.zip.b64",
-  "sha256": "5239f86ca7f2fb75361bb7ce0f8f98a1855790ef165f724e03529fee7f2281fc",
+  "version": "0.7.8",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.8.zip.b64",
+  "sha256": "8c7f12094a4c8967e48d4f85439273211cd23960171508306c43aebf1815f59b",
   "encoding": "base64",
-  "notes": "v0.7.7 Build workflow: Trim silences & speed modal (real silence cuts, speed/pitch, shots move with words, undo), Build video modal (Plan first with approval or All in one go, must-include, quality, time limit, Stop), Captions font & look (8 presets, custom colours/outline/shadow/glow, upload your .ttf/.otf — burned into export), director log with live steps + building timer, flagged-shot QA with Fix flagged, visible sound plan (library, chosen hits, dB levels), New Short Story kind/what-you-want/Write it again editable script, Settings voice style direction. Keys and projects preserved."
+  "notes": "New short creation flow matches reference video: exact layout/sizes, extras removed"
 }
