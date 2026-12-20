@@ -1,7 +1,7 @@
 {
-  "version": "0.5.16",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.16.zip.b64",
-  "sha256": "c29f9f9c0a2912c3f6318db058f3a080de805e5e4fb3f4ccca67042e431ff78d",
+  "version": "0.6.0",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.0.zip.b64",
+  "sha256": "80b589ccd61a30925095c30233063c8914d7c358c78c7d8459168fbfe3e40068",
   "encoding": "base64",
-  "notes": "Clear numbered Pipeline: 1 Script, 2 Voiceover, 3 Trim, 4 Storyboard, 5 Scenes, 6 Sound, 7 Export, 8 Thumbnail, 9 Post details. Progress bar + '4 of 9 done', gold Next sentence, Check the shots under the header, one aligned Open/Check/Make/Redo button per step, More/Less detail toggle. Timeline clicks fixed: single click on shot/caption/voice/music/effects only selects and opens edit controls - no preview jump, no page scroll, playhead stays. Playhead moves only by ruler, transport buttons or spacebar; double-click a shot previews it. Delete/Duplicate/Split verified working (Split uses playhead, or the shot middle; Undo restores). Split/Duplicate/Delete stay disabled with 'Select a shot first' until a shot is selected. Sound levels fixed: Music, Effects and Voice volume sliders change the preview mix live with % labels and save on release; Music/Effects/Voice mute checkboxes save and apply to preview and export."
+  "notes": "Beanhead 3D upgrade: bundled three.js inked 3D Filipino world (sari-sari, jeepney, palengke, bahay/kusina, street/fiesta), bean-head characters with blinking, talking mouths, hand gestures, sighs and reactions, aerial/orbit/tracking/push-in/whip-pan camera, word pop captions, phone chat insert, SFX + quiet bed. Existing Beanhead projects switch preview to the three.js renderer immediately (old settings auto-map to sets). Stick V1 Beanhead + Stick V2 Kwento recipes updated to the sari-sari edit standard (same edit, different story; Kwento Tagalog Luigi, Banga pacing, detailed storyboard). Same renderer in preview and 1080x1920 export, cancel export, classic 2D fallback if WebGL fails. Compact update pill with Details changelog modal and dismiss. Includes v0.5.16 numbered pipeline + timeline fixes."
 }
