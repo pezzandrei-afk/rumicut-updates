@@ -1,7 +1,7 @@
 {
-  "version": "0.5.10",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.10.zip.b64",
-  "sha256": "51f3b0a377f6a640248a17e1ca52a485549060fc11c9a84dea1218e4643ccbea",
+  "version": "0.5.11",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.11.zip.b64",
+  "sha256": "55f494c0a16908a016a7dca7c42c5cc3db0ff13a203e3b62a24d1d830cf808e3",
   "encoding": "base64",
-  "notes": "New Rumi Studio logo (gold R phone frame): sidebar, New short header, Settings/Usage version area and favicon now show it. On Windows the app also points your Desktop, Start Menu and pinned taskbar shortcuts at the new logo automatically \u2014 projects, keys and settings untouched. Note: the icon embedded inside the old EXE file itself can only change with the new installer; the shortcut/taskbar logo changes with this update."
+  "notes": "Channel characters are now in the system and usable in generation: Rei (The Guy, The Ghost, The Stick Figure), Kwento ni Lolo (Lolo Pilo, Lola, Apo Lalaki, Apo Babae), Beanhead (Curly, Glasses, Cap & Mustache, Red Cap, Granny). Characters screen is preloaded (all tabs incl. Stick animation V2) with Use in New short; New short Choose character and Editor lead changer use the same cast; supporting cast joins automatically, prompts/storyboard/renderer keep face, hair, outfit and colors consistent. Styles cards show exactly your 3 covers per channel and generation matches that cover look."
 }
