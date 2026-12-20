@@ -1,7 +1,7 @@
 {
-  "version": "0.5.15",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.15.zip.b64",
-  "sha256": "47e9b1086dadf2a4e99fdf0b0e42107e26474dbc6fcd41098c0ec84cbe333568",
+  "version": "0.5.16",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.5.16.zip.b64",
+  "sha256": "c29f9f9c0a2912c3f6318db058f3a080de805e5e4fb3f4ccca67042e431ff78d",
   "encoding": "base64",
-  "notes": "Character cards aligned: equal-height cards, Use in New short / Turnaround buttons pinned to the bottom on the same baseline, same button width. Same alignment fix in Choose character, Styles and Projects grids. Paste mode is now clear everywhere (Settings, New Short Settings, Editor AI panel, Script step): 5 numbered steps - 1 Copy AI prompt, 2 Paste it to Rumi in chat and send, 3 Copy Rumi's whole reply, 4 Paste reply in the box, 5 Apply. Shows what the reply looks like (starts with { JSON), progress states (prompt copied, waiting for reply, reply pasted), clear error if the pasted text is not a valid reply, and pasted text is never lost. Paste mode = no API key, Rumi in chat is the brain; API key mode = automatic inside the app."
+  "notes": "Clear numbered Pipeline: 1 Script, 2 Voiceover, 3 Trim, 4 Storyboard, 5 Scenes, 6 Sound, 7 Export, 8 Thumbnail, 9 Post details. Progress bar + '4 of 9 done', gold Next sentence, Check the shots under the header, one aligned Open/Check/Make/Redo button per step, More/Less detail toggle. Timeline clicks fixed: single click on shot/caption/voice/music/effects only selects and opens edit controls - no preview jump, no page scroll, playhead stays. Playhead moves only by ruler, transport buttons or spacebar; double-click a shot previews it. Delete/Duplicate/Split verified working (Split uses playhead, or the shot middle; Undo restores). Split/Duplicate/Delete stay disabled with 'Select a shot first' until a shot is selected. Sound levels fixed: Music, Effects and Voice volume sliders change the preview mix live with % labels and save on release; Music/Effects/Voice mute checkboxes save and apply to preview and export."
 }
