@@ -1,7 +1,7 @@
 {
-  "version": "0.7.0",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.0.zip.b64",
-  "sha256": "e3526d6b99929ac281e5012c0cdc90e87dfe378dff0f0eb918d1566cb3607b55",
+  "version": "0.7.1",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.1.zip.b64",
+  "sha256": "2a44c7f7021b5b8062314a32d722f654198eb9662cf89d11373d387fbfe74cbd",
   "encoding": "base64",
-  "notes": "Beanhead per-shot scene system: distinct sari-sari, bahay kusina, street night, jeepney, palengke, school, office bill counter and rain sets; storyboard props (electric bill envelopes, bulb, phone, coin, umbrella, fan), staging poses, camera framings and lighting moods build the actual scene per shot."
+  "notes": "Cast is reference, not a limit: the AI can invent any character the story needs (enforcer, vendor, kid, doctor...) and the renderer draws them. Shot thumbnails are now actual scene frames."
 }
