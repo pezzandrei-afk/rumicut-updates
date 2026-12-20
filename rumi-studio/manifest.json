@@ -1,7 +1,7 @@
 {
-  "version": "0.7.1",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.1.zip.b64",
-  "sha256": "2a44c7f7021b5b8062314a32d722f654198eb9662cf89d11373d387fbfe74cbd",
+  "version": "0.7.2",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.2.zip.b64",
+  "sha256": "7dba7297c9bff512d24d439cf5ab50ca6e479ef99f5ed9c91f928bc218a175c3",
   "encoding": "base64",
-  "notes": "Cast is reference, not a limit: the AI can invent any character the story needs (enforcer, vendor, kid, doctor...) and the renderer draws them. Shot thumbnails are now actual scene frames."
+  "notes": "Flow-to-flow audit: prompt-first Home, honest labels, compact Settings, shortcuts, no drawer hijack"
 }
