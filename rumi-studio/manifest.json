@@ -1,7 +1,7 @@
 {
-  "version": "0.7.4",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.4.zip.b64",
-  "sha256": "cc89a0678dca9cd0df43d2053d1c1a4adf55fdc23f02310f2e95a856b42630d5",
+  "version": "0.7.5",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.5.zip.b64",
+  "sha256": "ab53ee47373656ecd98721f3260c082805b93b2f38e2558a2ffab270b97206b9",
   "encoding": "base64",
-  "notes": "Change background music: pick your own mp3/wav/m4a/ogg from your PC (saved inside the project, waveform + duration shown), built-in beds list, remove music, loop toggle, fade in/out, trim/start/volume — preview and export use your choice."
+  "notes": "Stable timeline: clicking Shots/Voice/Captions/Music/SFX/Transitions no longer jumps the screen. Inspector is a fixed-height reserved slot."
 }
