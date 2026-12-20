@@ -1,7 +1,7 @@
 {
-  "version": "0.6.8",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.8.zip.b64",
-  "sha256": "efbdc075555849a6cb714f11addfa0bb28cb3cf1512cd6c2b8f90da0063d26a1",
+  "version": "0.6.9",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.6.9.zip.b64",
+  "sha256": "d8299c70cdadc3622a513aecfb4523d2d87c321c2d151436a055dc6e8fb3c28e",
   "encoding": "base64",
-  "notes": "Honest AI brain: only models from your own account are shown (Connect + Test connection loads them), Claude-style Model · Effort picker in Settings and Editor, no fake Done — starter template says Needs AI brain until a real AI writes it, paste prompt carries the full style recipe and replies keep every shot field."
+  "notes": "Rumi Bridge: pick Rumi (bridge) in Settings, add your private rumi-bridge repo + fine-grained token (that repo only), Test connection, tell Rumi the repo name in chat. Generate/Regenerate/AI edits go to personal Rumi through the private mailbox — Waiting for Rumi with elapsed + Cancel, reply takes minutes, applied automatically."
 }
