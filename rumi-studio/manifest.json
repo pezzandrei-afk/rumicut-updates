@@ -1,7 +1,7 @@
 {
-  "version": "0.7.14",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.14.zip.b64",
-  "sha256": "a5639a94d291b5a18d7024df0d61a6040679e8e442f3e9a66c0f2ec0183784e4",
+  "version": "0.7.15",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.15.zip.b64",
+  "sha256": "85a13769eb2afb2777533dbd09e454aed2f30dcec232599f1f8d70c485e0b33e",
   "encoding": "base64",
-  "notes": "Wake/cemetery/church/hospital sets, exact props only, auto-frame staging QA, readable captions, compact export panel"
+  "notes": "Ricks-style animation: Hook/Setup/Mocker close-up/Escalation/You-see/Payoff beats, continuous low gliding camera, shot-size variety, narration-first locations (doorway/darkness sets), body language, 1-2 word captions, no-crop staging"
 }
