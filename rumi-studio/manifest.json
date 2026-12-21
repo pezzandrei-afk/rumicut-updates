@@ -1,7 +1,7 @@
 {
-  "version": "0.7.12",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.12.zip.b64",
-  "sha256": "6181fc6f5212f0091c40a470a73dd1d76f5acff43da2dd4de932c22dc7457fa2",
+  "version": "0.7.13",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.13.zip.b64",
+  "sha256": "7cef0b086acecb37282d59c7a7fac30f325e75c33e2095cdb459a5c6766dbfcb",
   "encoding": "base64",
-  "notes": "Creating progress steps+timer; accurate Trim (real cuts, measured=predicted); editor starts Shots not built yet, Plan the shots gate, no default scene; Build modal + 13-look Captions modal with woff/woff2 fonts; scene-by-scene render log + Stop."
+  "notes": "Held-defect fixes: Creating progress steps+timer; accurate Trim (real cuts, measured=predicted); editor starts Shots not built yet with Plan the shots gate, no default scene; Build modal + 13-look Captions modal with woff/woff2 fonts; scene-by-scene render log + Stop; approved shots show while rendering."
 }
