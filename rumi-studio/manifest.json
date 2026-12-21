@@ -1,7 +1,7 @@
 {
-  "version": "0.7.11",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.11.zip.b64",
-  "sha256": "adddedba48a9ca077ee56bd9042d5d7d7482887a38046ea178bf9ab1db3a4dfc",
+  "version": "0.7.12",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.12.zip.b64",
+  "sha256": "6181fc6f5212f0091c40a470a73dd1d76f5acff43da2dd4de932c22dc7457fa2",
   "encoding": "base64",
-  "notes": "Voiceover card: Kokoro (free, offline) default tab, ElevenLabs, Google Gemini (free, needs key) last — creation + editor/settings"
+  "notes": "Creating progress steps+timer; accurate Trim (real cuts, measured=predicted); editor starts Shots not built yet, Plan the shots gate, no default scene; Build modal + 13-look Captions modal with woff/woff2 fonts; scene-by-scene render log + Stop."
 }
