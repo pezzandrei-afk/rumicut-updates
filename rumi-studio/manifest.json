@@ -1,7 +1,7 @@
 {
-  "version": "0.7.10",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.10.zip.b64",
-  "sha256": "9c305d3a59a546ebadde5b802de3cbb1d64d0266ea64b53acce78b205ce135f7",
+  "version": "0.7.11",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.11.zip.b64",
+  "sha256": "adddedba48a9ca077ee56bd9042d5d7d7482887a38046ea178bf9ab1db3a4dfc",
   "encoding": "base64",
-  "notes": "Story initial/after card states, compact modal, AI title + Name auto-fill, honest Gemini/ElevenLabs voice, Trim modal auto-opens after voiceover"
+  "notes": "Voiceover card: Kokoro (free, offline) default tab, ElevenLabs, Google Gemini (free, needs key) last — creation + editor/settings"
 }
