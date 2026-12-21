@@ -1,7 +1,7 @@
 {
-  "version": "0.7.9",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.9.zip.b64",
-  "sha256": "ae6d16609bcf708183cdf4a7d31770061beba5e2f5e2faa1c88c09d1a95dea78",
+  "version": "0.7.10",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.10.zip.b64",
+  "sha256": "9c305d3a59a546ebadde5b802de3cbb1d64d0266ea64b53acce78b205ce135f7",
   "encoding": "base64",
-  "notes": "Creation flow matches screenshots: Story one scroll page (topic+kind row, Write it again right, voice+direction+name), Settings Model/Effort/Summary/Create project, scroll preserved on click, trim modal labels"
+  "notes": "Story initial/after card states, compact modal, AI title + Name auto-fill, honest Gemini/ElevenLabs voice, Trim modal auto-opens after voiceover"
 }
