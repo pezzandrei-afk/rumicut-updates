@@ -1,7 +1,7 @@
 {
-  "version": "0.7.8",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.8.zip.b64",
-  "sha256": "8c7f12094a4c8967e48d4f85439273211cd23960171508306c43aebf1815f59b",
+  "version": "0.7.9",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.9.zip.b64",
+  "sha256": "ae6d16609bcf708183cdf4a7d31770061beba5e2f5e2faa1c88c09d1a95dea78",
   "encoding": "base64",
-  "notes": "New short creation flow matches reference video: exact layout/sizes, extras removed"
+  "notes": "Creation flow matches screenshots: Story one scroll page (topic+kind row, Write it again right, voice+direction+name), Settings Model/Effort/Summary/Create project, scroll preserved on click, trim modal labels"
 }
