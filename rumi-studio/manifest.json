@@ -1,7 +1,7 @@
 {
-  "version": "0.7.15",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.15.zip.b64",
-  "sha256": "85a13769eb2afb2777533dbd09e454aed2f30dcec232599f1f8d70c485e0b33e",
+  "version": "0.7.17",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.17.zip.b64",
+  "sha256": "02ee1ee4c5e56ef3fa42e32b475fa573d779fddd3b1e7b82290f7a41b1c59051",
   "encoding": "base64",
-  "notes": "Ricks-style animation: Hook/Setup/Mocker close-up/Escalation/You-see/Payoff beats, continuous low gliding camera, shot-size variety, narration-first locations (doorway/darkness sets), body language, 1-2 word captions, no-crop staging"
+  "notes": "Pipeline reality fix: storyboard approval gate visible, one build per project (no corrupt exports), words timed to actual voice speech, sound mixed and verified -14 LUFS, thumbnail from striking moment, post caption from hook, honest 1080x1920 export label, Auto/You pipeline badges"
 }
