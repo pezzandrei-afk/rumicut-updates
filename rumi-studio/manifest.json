@@ -1,7 +1,7 @@
 {
-  "version": "0.7.35",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.35.zip.b64",
-  "sha256": "bf1d6f8af445eb1a9f4f799eb6edfe06d95b4228a9481dada18516b3b56e11ef",
+  "version": "0.7.36",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.36.zip.b64",
+  "sha256": "3b2ab3515f79191d545c56939c003d34c4e9ecbd4bba179d23eae0f090bcfdb7",
   "encoding": "base64",
-  "notes": "Progress % inside bar, time top-right, Cancel bottom-right, Back/Next right side, X centered"
+  "notes": "Trim preview player + exact narration prop"
 }
