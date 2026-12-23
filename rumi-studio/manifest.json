@@ -1,7 +1,7 @@
 {
-  "version": "0.7.20",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.20.zip.b64",
-  "sha256": "06df43ed4cdc70c567c7f9b755e22c1ef2d8514ed852ba64800da0590d846f0f",
+  "version": "0.7.21",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.21.zip.b64",
+  "sha256": "0a9831c96b77d206ca7e6a6041d30e9641887e0551a56f9fc06114840befc5a5",
   "encoding": "base64",
-  "notes": "Bridge-render flaws fixed: base64-parts stem upload, no silent Studio fallback, honest rendering labels/no fake %, panel count from script (no 60 target), Bridge timeout min 120min"
+  "notes": "Only Stick Animation V1 usable; other styles COMING SOON. Character option removed - connected AI decides lead and side cast."
 }
