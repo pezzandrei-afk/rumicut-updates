@@ -1,7 +1,7 @@
 {
-  "version": "0.7.18",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.18.zip.b64",
-  "sha256": "ef3153e0b5fa534a76f889c02b7603269d5d876c8f7748ec9600e66e106eadad",
+  "version": "0.7.19",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.19.zip.b64",
+  "sha256": "78b37d5b8459822b9553673439929ea79316063e799684cf86f8515164724026",
   "encoding": "base64",
-  "notes": "Audit fixes: approval cleared on storyboard rewrite/edit, build-approve verifies waiting plan, voice replacement invalidates trim/sound/export, first comment in post package, voice offset never truncates narration, export outputs probed before Done"
+  "notes": "Bridge-render: Rumi creates scenes like chat, Studio holds/edits/exports; Studio renderer explicit fallback. Flagged jeepney/night fix actually clears flags."
 }
