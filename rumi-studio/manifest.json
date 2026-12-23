@@ -1,7 +1,7 @@
 {
-  "version": "0.7.23",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.23.zip.b64",
-  "sha256": "fd6d42ffc43b3dedfe74518eadcaa8e00c893143467fc09244ba7c96a693610d",
+  "version": "0.7.24",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.24.zip.b64",
+  "sha256": "49674288ab04e0e5aa5b9253dbee0e0df6d0dcbf1b73a1cce10c5010216b3511",
   "encoding": "base64",
-  "notes": "Effort only for providers/models that really support it (hidden for Rumi Bridge/Paste, chip Model only, no fake effort sent) + real measured Creating progress bar (weighted steps, Kokoro chunks, upload bytes, striped indeterminate where unmeasurable)"
+  "notes": "Fire captions applied in Beanhead preview/export/Bridge; Windows locked-file save retry"
 }
