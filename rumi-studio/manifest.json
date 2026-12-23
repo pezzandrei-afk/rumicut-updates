@@ -1,7 +1,7 @@
 {
-  "version": "0.7.22",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.22.zip.b64",
-  "sha256": "d574aef64793397feeb1f4e36ebe9945c174d6b15b6095133ee2998d5013dd09",
+  "version": "0.7.23",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.23.zip.b64",
+  "sha256": "fd6d42ffc43b3dedfe74518eadcaa8e00c893143467fc09244ba7c96a693610d",
   "encoding": "base64",
-  "notes": "v0.7.22: Script by AI provider only — local template script/storyboard removed everywhere. Write/Write again goes to connected AI, Rumi bridge (async wait + cancel), or Paste with a real pasted AI reply. Not ready/failure = plain error + setup steps. Next/Create blocked until a real AI reply. Script source label shows provider + model. Old template projects blocked until regenerated with AI. No Use template anyway."
+  "notes": "Effort only for providers/models that really support it (hidden for Rumi Bridge/Paste, chip Model only, no fake effort sent) + real measured Creating progress bar (weighted steps, Kokoro chunks, upload bytes, striped indeterminate where unmeasurable)"
 }
