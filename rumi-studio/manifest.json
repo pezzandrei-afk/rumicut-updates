@@ -1,7 +1,7 @@
 {
-  "version": "0.7.29",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.29.zip.b64",
-  "sha256": "6c5d26f00882c11988399aa5eb5c3080b5cc8cd512ebad6030e51701ec014290",
+  "version": "0.7.30",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.30.zip.b64",
+  "sha256": "fdfdca26109a1202f672769b7e2622188a874dc9a09b6f76810015f859e4cfb6",
   "encoding": "base64",
-  "notes": "Studio renderer removed — connected AI only scenes; storyboard placeholder preview"
+  "notes": "Writing stage percentage progress; signed AI script Create fix; centered New Short buttons"
 }
