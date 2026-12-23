@@ -1,7 +1,7 @@
 {
-  "version": "0.7.26",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.26.zip.b64",
-  "sha256": "2c5f042e895c3d4e3e44526da0b7515b8ee81873acc6588ce18f09b2d9db466a",
+  "version": "0.7.27",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.27.zip.b64",
+  "sha256": "fde17718d9d8fe8a8406a7f34cf178dec5d5630ecd401e4ccd1d28e0142346a1",
   "encoding": "base64",
-  "notes": "Story top reminders removed; writing status with progress, elapsed and Cancel inside story card below Write button"
+  "notes": "Removed unnecessary helper/reminder text systemwide; kept labels, status, errors, actions."
 }
