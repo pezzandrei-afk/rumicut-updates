@@ -1,7 +1,7 @@
 {
-  "version": "0.7.25",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.25.zip.b64",
-  "sha256": "6715e098d166a939cf819d241936f88cf8408754ac53c4cfd53f10615be962a5",
+  "version": "0.7.26",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.26.zip.b64",
+  "sha256": "2c5f042e895c3d4e3e44526da0b7515b8ee81873acc6588ce18f09b2d9db466a",
   "encoding": "base64",
-  "notes": "Fix flagged-shot loop: canonical setting from narration, jeepney/street/terminal synonyms, Fix flagged actually repairs setting/prop and revalidates to zero"
+  "notes": "Story top reminders removed; writing status with progress, elapsed and Cancel inside story card below Write button"
 }
