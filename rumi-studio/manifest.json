@@ -1,7 +1,7 @@
 {
-  "version": "0.7.32",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.32.zip.b64",
-  "sha256": "5aa573e511fb142e534ac626a46d78d9fef60d8e390f00e7d909fc077eecc211",
+  "version": "0.7.33",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.33.zip.b64",
+  "sha256": "c7e74e96b9ca808746afdf973caf86645339adb72d6db05ae02d2f982e72c9f0",
   "encoding": "base64",
-  "notes": "Every AI provider works: Bridge, Claude, OpenAI, Gemini and Paste share script, storyboard, cast, scene direction, plan, chat edits/questions, title, post and first comment. Paste copies the exact edit/question prompt. Incomplete AI replies are rejected plainly."
+  "notes": "Vertical 9:16 only, length guide not word limit, What you want guide"
 }
