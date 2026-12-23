@@ -1,7 +1,7 @@
 {
-  "version": "0.7.36",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.36.zip.b64",
-  "sha256": "3b2ab3515f79191d545c56939c003d34c4e9ecbd4bba179d23eae0f090bcfdb7",
+  "version": "0.7.37",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.37.zip.b64",
+  "sha256": "5ca0a0e2b844cfd63704c7077a6782107194a604893cd722aa19b97357d624ac",
   "encoding": "base64",
-  "notes": "Trim preview player + exact narration prop"
+  "notes": "Beanhead quality: shadows textures emotion frame-one payoff"
 }
