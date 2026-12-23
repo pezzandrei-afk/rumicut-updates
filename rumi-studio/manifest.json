@@ -1,7 +1,7 @@
 {
-  "version": "0.7.19",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.19.zip.b64",
-  "sha256": "78b37d5b8459822b9553673439929ea79316063e799684cf86f8515164724026",
+  "version": "0.7.20",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.20.zip.b64",
+  "sha256": "06df43ed4cdc70c567c7f9b755e22c1ef2d8514ed852ba64800da0590d846f0f",
   "encoding": "base64",
-  "notes": "Bridge-render: Rumi creates scenes like chat, Studio holds/edits/exports; Studio renderer explicit fallback. Flagged jeepney/night fix actually clears flags."
+  "notes": "Bridge-render flaws fixed: base64-parts stem upload, no silent Studio fallback, honest rendering labels/no fake %, panel count from script (no 60 target), Bridge timeout min 120min"
 }
