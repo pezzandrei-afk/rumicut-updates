@@ -1,7 +1,7 @@
 {
-  "version": "0.7.21",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.21.zip.b64",
-  "sha256": "0a9831c96b77d206ca7e6a6041d30e9641887e0551a56f9fc06114840befc5a5",
+  "version": "0.7.22",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.22.zip.b64",
+  "sha256": "d574aef64793397feeb1f4e36ebe9945c174d6b15b6095133ee2998d5013dd09",
   "encoding": "base64",
-  "notes": "Only Stick Animation V1 usable; other styles COMING SOON. Character option removed - connected AI decides lead and side cast."
+  "notes": "v0.7.22: Script by AI provider only — local template script/storyboard removed everywhere. Write/Write again goes to connected AI, Rumi bridge (async wait + cancel), or Paste with a real pasted AI reply. Not ready/failure = plain error + setup steps. Next/Create blocked until a real AI reply. Script source label shows provider + model. Old template projects blocked until regenerated with AI. No Use template anyway."
 }
