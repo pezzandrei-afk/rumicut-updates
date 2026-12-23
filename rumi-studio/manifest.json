@@ -1,7 +1,7 @@
 {
-  "version": "0.7.30",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.30.zip.b64",
-  "sha256": "fdfdca26109a1202f672769b7e2622188a874dc9a09b6f76810015f859e4cfb6",
+  "version": "0.7.31",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.31.zip.b64",
+  "sha256": "c955027f166db92eac6c0e09311702d5d4fff9f5e9b3e94f03bd2f657783be51",
   "encoding": "base64",
-  "notes": "Writing stage percentage progress; signed AI script Create fix; centered New Short buttons"
+  "notes": "Beanhead engine restored generalized: AI storyboard + Beanhead engine preview/export, streetlight/jeepney/sari-sari sets, same Beanhead skill/schema for Bridge/Claude/OpenAI/Gemini/Paste (direction JSON only), no Bridge-render/classic fallback"
 }
