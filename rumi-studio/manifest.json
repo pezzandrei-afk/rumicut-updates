@@ -1,7 +1,7 @@
 {
-  "version": "0.7.31",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.31.zip.b64",
-  "sha256": "c955027f166db92eac6c0e09311702d5d4fff9f5e9b3e94f03bd2f657783be51",
+  "version": "0.7.32",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.32.zip.b64",
+  "sha256": "5aa573e511fb142e534ac626a46d78d9fef60d8e390f00e7d909fc077eecc211",
   "encoding": "base64",
-  "notes": "Beanhead engine restored generalized: AI storyboard + Beanhead engine preview/export, streetlight/jeepney/sari-sari sets, same Beanhead skill/schema for Bridge/Claude/OpenAI/Gemini/Paste (direction JSON only), no Bridge-render/classic fallback"
+  "notes": "Every AI provider works: Bridge, Claude, OpenAI, Gemini and Paste share script, storyboard, cast, scene direction, plan, chat edits/questions, title, post and first comment. Paste copies the exact edit/question prompt. Incomplete AI replies are rejected plainly."
 }
