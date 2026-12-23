@@ -1,7 +1,7 @@
 {
-  "version": "0.7.33",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.33.zip.b64",
-  "sha256": "c7e74e96b9ca808746afdf973caf86645339adb72d6db05ae02d2f982e72c9f0",
+  "version": "0.7.34",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.34.zip.b64",
+  "sha256": "582c649bf3d2c83ac84c12920926f19bfafc891a184c4338a64a3b7e1b78cdeb",
   "encoding": "base64",
-  "notes": "Vertical 9:16 only, length guide not word limit, What you want guide"
+  "notes": "One length control only in Story; Start cleaned"
 }
