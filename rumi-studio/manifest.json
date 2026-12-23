@@ -1,7 +1,7 @@
 {
-  "version": "0.7.24",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.24.zip.b64",
-  "sha256": "49674288ab04e0e5aa5b9253dbee0e0df6d0dcbf1b73a1cce10c5010216b3511",
+  "version": "0.7.25",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.25.zip.b64",
+  "sha256": "6715e098d166a939cf819d241936f88cf8408754ac53c4cfd53f10615be962a5",
   "encoding": "base64",
-  "notes": "Fire captions applied in Beanhead preview/export/Bridge; Windows locked-file save retry"
+  "notes": "Fix flagged-shot loop: canonical setting from narration, jeepney/street/terminal synonyms, Fix flagged actually repairs setting/prop and revalidates to zero"
 }
