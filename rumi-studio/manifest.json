@@ -1,7 +1,7 @@
 {
-  "version": "0.7.37",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.37.zip.b64",
-  "sha256": "5ca0a0e2b844cfd63704c7077a6782107194a604893cd722aa19b97357d624ac",
+  "version": "0.7.38",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.38.zip.b64",
+  "sha256": "9de8bf11239bdd7dc5e99ea577765012430ff441f359da4d0573a86eb0848d1e",
   "encoding": "base64",
-  "notes": "Beanhead quality: shadows textures emotion frame-one payoff"
+  "notes": "Studio Control: Rumi in chat operates Studio via bridge (gated delete/post/spend)"
 }
