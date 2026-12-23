@@ -1,7 +1,7 @@
 {
-  "version": "0.7.34",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.34.zip.b64",
-  "sha256": "582c649bf3d2c83ac84c12920926f19bfafc891a184c4338a64a3b7e1b78cdeb",
+  "version": "0.7.35",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.35.zip.b64",
+  "sha256": "bf1d6f8af445eb1a9f4f799eb6edfe06d95b4228a9481dada18516b3b56e11ef",
   "encoding": "base64",
-  "notes": "One length control only in Story; Start cleaned"
+  "notes": "Progress % inside bar, time top-right, Cancel bottom-right, Back/Next right side, X centered"
 }
