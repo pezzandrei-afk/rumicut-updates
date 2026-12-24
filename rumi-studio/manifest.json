@@ -1,7 +1,7 @@
 {
-  "version": "0.7.39",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.39.zip.b64",
-  "sha256": "1d79260cedbcd228de9dadbc3f424e867727e344a068550e0307c8546c628d13",
+  "version": "0.7.40",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.40.zip.b64",
+  "sha256": "e4bcc4331475bb82ffac8ad7a196394f0d34ae041f578bcdb560f6ccd5fd074e",
   "encoding": "base64",
-  "notes": "Watch Rumi create in Chrome: fixed Studio URL http://127.0.0.1:8770/ (fallback if busy), Settings Open in Chrome, visible Rumi activity/progress card, project auto-opens."
+  "notes": "fetch_export: Rumi can pull exported preview MP4 to chat via bridge; project card Exported 100% sync"
 }
