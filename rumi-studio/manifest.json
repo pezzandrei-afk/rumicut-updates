@@ -1,7 +1,7 @@
 {
-  "version": "0.7.40",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.40.zip.b64",
-  "sha256": "e4bcc4331475bb82ffac8ad7a196394f0d34ae041f578bcdb560f6ccd5fd074e",
+  "version": "0.7.41",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.41.zip.b64",
+  "sha256": "425c2be1d7d2cf9e8682b279103c351df695c92529c70216a51c6d4daf309794",
   "encoding": "base64",
-  "notes": "fetch_export: Rumi can pull exported preview MP4 to chat via bridge; project card Exported 100% sync"
+  "notes": "Kwento ni Lolo skill set embedded: usable Kwento style, Banga pacing, sarcasm asides, Luigi Tagalog, karaoke captions"
 }
