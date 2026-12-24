@@ -1,7 +1,7 @@
 {
-  "version": "0.7.41",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.41.zip.b64",
-  "sha256": "425c2be1d7d2cf9e8682b279103c351df695c92529c70216a51c6d4daf309794",
+  "version": "0.7.42",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.42.zip.b64",
+  "sha256": "c6b3840754fbd47611ba6ccea8d82f5121ee78b95fff8849d795cf124a3731ef",
   "encoding": "base64",
-  "notes": "Kwento ni Lolo skill set embedded: usable Kwento style, Banga pacing, sarcasm asides, Luigi Tagalog, karaoke captions"
+  "notes": "Real Kwento chat props in Studio renderer: lampara (flickering flame), banga, bote, walis, lubid+haligi, pala, parol, bangka, garapon, hamon; Kwento skill 1.1.0"
 }
