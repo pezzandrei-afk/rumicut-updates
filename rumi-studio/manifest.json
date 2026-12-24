@@ -1,7 +1,7 @@
 {
-  "version": "0.7.43",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.43.zip.b64",
-  "sha256": "8db4c9491f593baa891b9a255ef672b681ad748b3fe4f6020ff0cadb157f3d1c",
+  "version": "0.7.44",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.44.zip.b64",
+  "sha256": "eb8c4e28cf41990014feb571ca6f4fe34c13084ee1813bbf772debb27368d909",
   "encoding": "base64",
-  "notes": "Skill/style isolation: modular skill registry, selected style loads only its skill/schema/props/captions/voice into provider prompt and render; project stores skill id/version; switching style clears previous skill context; unknown/coming-soon styles never borrow another skill."
+  "notes": "Kwento skill 1.2.0 working library: basket/coins/ledger/sign props, slap/carry/write/pay/count clips, set variants, camera rules, narration verb/object validator"
 }
