@@ -1,7 +1,7 @@
 {
-  "version": "0.7.42",
-  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.42.zip.b64",
-  "sha256": "c6b3840754fbd47611ba6ccea8d82f5121ee78b95fff8849d795cf124a3731ef",
+  "version": "0.7.43",
+  "url": "https://raw.githubusercontent.com/pezzandrei-afk/rumicut-updates/main/rumi-studio/rumi-studio-update-0.7.43.zip.b64",
+  "sha256": "8db4c9491f593baa891b9a255ef672b681ad748b3fe4f6020ff0cadb157f3d1c",
   "encoding": "base64",
-  "notes": "Real Kwento chat props in Studio renderer: lampara (flickering flame), banga, bote, walis, lubid+haligi, pala, parol, bangka, garapon, hamon; Kwento skill 1.1.0"
+  "notes": "Skill/style isolation: modular skill registry, selected style loads only its skill/schema/props/captions/voice into provider prompt and render; project stores skill id/version; switching style clears previous skill context; unknown/coming-soon styles never borrow another skill."
 }
